@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benim Web Sitem</title>
+    <style>
+        body { font-family: sans-serif; background-color: #f4f4f4; text-align: center; }
+        .container { background: white; width: 50%; margin: 50px auto; padding: 20px; border-radius: 10px; box-shadow: 0px 0px 10px gray; }
+        h1 { color: #333; }
+        p { color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Not Defteri ile Yapıldı!</h1>
+        <p>Bu siteyi hiçbir program kullanmadan, sadece HTML ve CSS ile hazırladım.</p>
+        <hr>
+        <p>Şimdi bunu GitHub'a yükleyip VDS üzerinden yayınlayacağım.</p>
+    </div>
+</body>
+</html>
