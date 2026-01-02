@@ -3,20 +3,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Benim Web Sitem</title>
+    <title>ttni Network | Market</title>
     <style>
-        body { font-family: sans-serif; background-color: #f4f4f4; text-align: center; }
-        .container { background: white; width: 50%; margin: 50px auto; padding: 20px; border-radius: 10px; box-shadow: 0px 0px 10px gray; }
-        h1 { color: #333; }
-        p { color: #666; }
+        /* GENEL AYARLAR */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #0f172a; /* Koyu modern arka plan */
+            color: white;
+            padding: 50px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, #fbbf24, #f59e0b); /* Altın rengi */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #94a3b8;
+            font-size: 1.2rem;
+        }
+
+        /* RANK KARTLARI DÜZENİ */
+        .rank-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .rank-card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 20px;
+            padding: 30px;
+            width: 300px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .rank-card:hover {
+            transform: translateY(-10px);
+            border-color: #3b82f6;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .rank-name {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* Ranklara Özel Renkler */
+        .vip { color: #55FF55; }      /* Yeşil */
+        .mvip { color: #55FFFF; }     /* Turkuaz */
+        .helper { color: #FF55FF; }   /* Pembe/Mor */
+
+        .price {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #cbd5e1;
+        }
+
+        .features {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 30px;
+            color: #94a3b8;
+        }
+
+        .features li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .features li::before {
+            content: "✔";
+            margin-right: 10px;
+            color: #3b82f6;
+        }
+
+        /* SATIN AL BUTONU */
+        .buy-btn {
+            display: block;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #2563eb;
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+        }
+
+        /* Süsleme: Parlama efekti */
+        .rank-card::after {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+            z-index: 0;
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Not Defteri ile Yapıldı!</h1>
-        <p>Bu siteyi hiçbir program kullanmadan, sadece HTML ve CSS ile hazırladım.</p>
-        <hr>
-        <p>Şimdi bunu GitHub'a yükleyip VDS üzerinden yayınlayacağım.</p>
+
+    <header>
+        <h1>ttni Network</h1>
+        <p>Sunucumuzdaki deneyiminizi bir üst seviyeye taşıyın!</p>
+    </header>
+
+    <div class="rank-container">
+        
+        <div class="rank-card">
+            <div class="rank-name vip">VIP</div>
+            <div class="price">25 TL / Ay</div>
+            <ul class="features">
+                <li>Özel [VIP] Tagı</li>
+                <li>Hızlı Giriş Hakkı</li>
+                <li>3 Adet Home Hakkı</li>
+                <li>Özel VIP Kiti</li>
+            </ul>
+            <a href="#" class="buy-btn">SATIN AL</a>
+        </div>
+
+        <div class="rank-card">
+            <div class="rank-name mvip">MVIP</div>
+            <div class="price">50 TL / Ay</div>
+            <ul class="features">
+                <li>Özel [MVIP] Tagı</li>
+                <li>Uçma Yetkisi (/fly)</li>
+                <li>10 Adet Home Hakkı</li>
+                <li>Gelişmiş MVIP Kiti</li>
+            </ul>
+            <a href="#" class="buy-btn" style="background: #0891b2;">SATIN AL</a>
+        </div>
+
+        <div class="rank-card">
+            <div class="rank-name helper">HELPER</div>
+            <div class="price">Ücretsiz (Başvuru)</div>
+            <ul class="features">
+                <li>Özel [HELPER] Tagı</li>
+                <li>Sohbet Yönetimi</li>
+                <li>Destek Yetkileri</li>
+                <li>Ekibe Katılma Şansı</li>
+            </ul>
+            <a href="#" class="buy-btn" style="background: #a21caf;">BAŞVUR</a>
+        </div>
+
     </div>
+
 </body>
 </html>
